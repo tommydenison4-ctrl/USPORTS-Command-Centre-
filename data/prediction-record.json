@@ -1135,11 +1135,11 @@
       "probability": 0.5787347889228203,
       "publishedAt": "2026-11-22T02:05:07.263Z",
       "source": "data/pregame-predictions-usports.json",
-      "status": "pending",
-      "winner": null,
-      "awayScore": null,
-      "homeScore": null,
-      "resultSource": null
+      "status": "incorrect",
+      "winner": "montreal",
+      "awayScore": 16,
+      "homeScore": 19,
+      "resultSource": "https://en.usports.ca/sports/fball/2026-27c/boxscores/20261128_vs0b.xml"
     }
   ],
   "firstPick": "2026-09-25",
